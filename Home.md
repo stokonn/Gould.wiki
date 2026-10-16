@@ -21,3 +21,5 @@ These are actual emulator captures of the unreleased 0.9.2 development build, us
 ![Bach’s Secret](images/bach-keyboard-development.png)
 
 ![Offline terminal easter egg](images/tux-development.png)
+
+[Verification status](Verification) separates automated/emulator checks from the owner’s reported successful Google authentication. Remaining account behaviors are not yet verified.

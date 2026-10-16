@@ -7,3 +7,5 @@
 - [FAQ & Troubleshooting](FAQ-and-Troubleshooting)
 - [Changelog & Roadmap](Changelog-and-Roadmap)
 - [Credits & Licenses](Credits-and-Licenses)
+
+- [Verification status](Verification)

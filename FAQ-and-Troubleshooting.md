@@ -1,6 +1,6 @@
 # FAQ & Troubleshooting
 
-**Can I use Goldberg without Google?** Yes. Local profiles and practice do not require an account. The 0.9.2 Google integration is under verification; no successful account authentication is claimed.
+**Can I use Goldberg without Google?** Yes. Local profiles and practice do not require an account. The 0.9.2 Google integration is under verification; the owner reports successful Google authentication on a Samsung Galaxy A55, performed manually by the owner. Avatar import, nickname preservation, authenticated restart, account switching and sign-out remain unverified.
 
 **Does Google mean cloud backup?** No. No practice synchronization is implemented. Export portable backups yourself.
 
