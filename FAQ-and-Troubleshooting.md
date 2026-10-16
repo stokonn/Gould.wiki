@@ -1,6 +1,6 @@
 # FAQ & Troubleshooting
 
-**Can I use Goldberg without Google?** Yes. Local profiles and practice do not require an account. Google sign-in is currently blocked by missing OAuth configuration and has not been tested.
+**Can I use Goldberg without Google?** Yes. Local profiles and practice do not require an account. The 0.9.2 Google integration is under verification; no successful account authentication is claimed.
 
 **Does Google mean cloud backup?** No. No practice synchronization is implemented. Export portable backups yourself.
 
@@ -16,6 +16,6 @@
 
 **Was the owner's phone tested?** No. Physical-phone operations are prohibited. Emulator checks, when completed, are recorded separately with actual screenshots/test results.
 
-**Where is development tracked?** The permanent [Goldberg Development Project](https://github.com/users/stokonn/projects/2) is private and accessible to authorized accounts. Public Issues and milestones live in [the repository](https://github.com/stokonn/Goldberg/issues). The Wiki is published separately from the Android release. Google identity remains blocked, and a documentation update is not a claim that 0.9.2 has been released.
+**Where is development tracked?** The permanent [Goldberg Development Project](https://github.com/users/stokonn/projects/2) is private and accessible to authorized accounts. Public Issues and milestones live in [the repository](https://github.com/stokonn/Goldberg/issues). The Wiki is published separately from the Android release. Google identity runtime verification remains pending, and a documentation update is not a claim that 0.9.2 has been released.
 
 [Home](Home) · [Getting Started](Getting-Started)

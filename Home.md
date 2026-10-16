@@ -9,3 +9,15 @@ Start with [Getting Started](Getting-Started), then read the [User Guide](User-G
 Screenshots will be added only after actual emulator capture and inspection. No illustrative mockup is presented as a verified app screenshot. No physical-phone verification is claimed.
 
 created by stokonn with love <3
+
+## Development screenshots
+
+These are actual emulator captures of the unreleased 0.9.2 development build, using controlled test data. They are not physical-device verification or evidence of completed Google sign-in.
+
+![Home — light theme](images/home-development.png)
+
+![Profile — Czech](images/profile-czech-development.png)
+
+![Bach’s Secret](images/bach-keyboard-development.png)
+
+![Offline terminal easter egg](images/tux-development.png)
