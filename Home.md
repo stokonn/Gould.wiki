@@ -1,1 +1,11 @@
-Welcome to the Goldberg wiki!
+# Goldberg
+
+Goldberg is a native Android music journal for classical pianists, created by stokonn. It combines a personal repertoire, manual and experimental Smart Practice timing, multi-piece session review, statistics and earned badges.
+
+The latest published build is [Goldberg 0.9.1 Beta](https://github.com/stokonn/Goldberg/releases/tag/v0.9.1). Goldberg 0.9.2 is under development and is not yet released. This Wiki describes the published application and explicitly labels the developing 0.9.2 changes; it does not announce a 0.9.2 release.
+
+Start with [Getting Started](Getting-Started), then read the [User Guide](User-Guide). See [Settings & Customization](Settings-and-Customization), [FAQ & Troubleshooting](FAQ-and-Troubleshooting), [Developer Guide](Developer-Guide), [Changelog & Roadmap](Changelog-and-Roadmap) and [Credits & Licenses](Credits-and-Licenses).
+
+Screenshots will be added only after actual emulator capture and inspection. No illustrative mockup is presented as a verified app screenshot. No physical-phone verification is claimed.
+
+created by stokonn with love <3
