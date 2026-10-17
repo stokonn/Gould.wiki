@@ -31,7 +31,7 @@ Official syntax references: [Codex](https://developers.openai.com/codex/guides/a
 
 ## Permanent GitHub workflow
 
-Reuse the Goldberg Development Project across versions and organize Issues by milestone. Update statuses truthfully and close only verified tasks. Maintain the English Wiki from docs/wiki and keep its navigation/screenshot evidence current. AGENTS.md authorizes automatic commit/push/release only after all mandatory acceptance gates pass, including source/artifact/version/signing checks. These instruction files are behavioral policy, not a GitHub branch-protection enforcement mechanism. Missing permissions or an uninitialized Wiki remain reported blockers; never claim remote operations succeeded without checking the API.
+Reuse the [Goldberg Development Project](https://github.com/users/stokonn/projects/2) across versions and organize Issues by milestone. Its Board view is grouped by Status; it remains private to authorized accounts. Update statuses truthfully and close only verified tasks. Maintain the English Wiki from docs/wiki and keep its navigation/screenshot evidence current. AGENTS.md authorizes automatic commit/push/release only after all mandatory acceptance gates pass, including source/artifact/version/signing checks. These instruction files are behavioral policy, not a GitHub branch-protection enforcement mechanism. Missing permissions or an uninitialized Wiki remain reported blockers; never claim remote operations succeeded without checking the API.
 
 Do not invoke old release scripts blindly. A successful compile alone cannot authorize publication. Keep the current compatible signing key, compare actual APK certificates, publish only a new nonconflicting annotated version tag and verify the uploaded asset digest.
 

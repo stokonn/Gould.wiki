@@ -6,7 +6,7 @@ The latest published build is [Goldberg 0.9.1 Beta](https://github.com/stokonn/G
 
 Start with [Getting Started](Getting-Started), then read the [User Guide](User-Guide). See [Settings & Customization](Settings-and-Customization), [FAQ & Troubleshooting](FAQ-and-Troubleshooting), [Developer Guide](Developer-Guide), [Changelog & Roadmap](Changelog-and-Roadmap) and [Credits & Licenses](Credits-and-Licenses).
 
-Screenshots will be added only after actual emulator capture and inspection. No illustrative mockup is presented as a verified app screenshot. No physical-phone verification is claimed.
+Screenshots are added only after actual emulator capture and inspection. No illustrative mockup is presented as a verified app screenshot. Codex performs no physical-phone testing; owner-reported results are attributed separately below.
 
 created by stokonn with love <3
 
