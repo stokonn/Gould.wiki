@@ -1,41 +1,42 @@
-# Verification status — Goldberg 0.9.2
+# Verification — Goldberg 0.9.2
 
-Goldberg 0.9.2 is still an unreleased development candidate. A passing build does not imply release acceptance.
+The six previously outstanding Google scenarios now pass owner-reported manual verification. Application acceptance is complete; remote CI and release publication are tracked separately in [Issue #17](https://github.com/stokonn/Goldberg/issues/17). This page does not claim that a release has already been published.
 
-## User-reported manual evidence
+## Owner-reported manual Google results
 
-On 2026-10-16, the owner reported successfully installing Goldberg 0.9.2 on a Samsung Galaxy A55 using `adb install -r` and successfully authenticating through real Google Sign-In. **The owner performed this manual test; Codex did not perform physical-device testing.** No exact APK digest or device log accompanied the report.
+On 2026-10-17, the owner personally tested the latest installed build on a Samsung Galaxy A55 and individually confirmed these scenarios. **Codex did not perform the physical-device tests. No exact installed APK digest or device logs were supplied.** Do not infer unrelated authentication, networking, migration or UI results.
 
-| Google behavior | Verification status |
-| --- | --- |
-| Real Google authentication | User-reported manual PASS |
-| Google display-name initialization | UNVERIFIED |
-| Google avatar import | UNVERIFIED |
-| Customized nickname preservation during synchronization | UNVERIFIED end to end; local policy tests pass |
-| Authenticated application restart | UNVERIFIED |
-| Account switching | UNVERIFIED |
-| Provider sign-out | UNVERIFIED |
+| Scenario | Result | Reported observation |
+| --- | --- | --- |
+| Google display-name import | PASS — owner-reported manual verification | Account name retrieved and displayed |
+| Google profile-picture import | PASS — owner-reported manual verification | Imported after required media consent |
+| Manual nickname preservation | PASS — owner-reported manual verification | Customized nickname not overwritten |
+| Authentication persistence | PASS — owner-reported manual verification | Signed-in state retained after full close/reopen |
+| Sign-out and local data preservation | PASS — owner-reported manual verification | Sign-out worked; existing local data remained intact |
+| Google account switching | PASS — owner-reported manual verification | Another account selected without losing existing local data |
 
-The installation report does not establish retention of every user-data field. A separately seeded emulator upgrade preserves the original tested history/draft/profile/badge records. Do not broaden either source of evidence beyond what it checks.
+The owner previously reported successful real sign-in and an in-place installation. These statements are not automated tests and are not emulator results.
 
 ## Automated and emulator evidence
 
-Fresh checks on 2026-10-17 pass 70 JVM tests and 31 executed Android instrumentation tests on an isolated emulator after the Home and avatar-decoder corrections. Host SQLite migration, historical backup, history paging, English/Czech localization and instruction/Wiki structure checks pass. Lint has zero errors and 57 warnings; these are not claimed resolved. Screenshots on this Wiki are actual emulator captures with controlled test data.
+- 70 JVM tests and 31 actually executed Android instrumentation tests passed on the unchanged final application source.
+- Host migrations (schemas 1–6 into 7), historical backup formats, history paging, 755 CZ/EN resources and canonical agent-policy/Wiki checks pass.
+- Lint: zero errors, 57 reviewed warnings; warnings are not claimed resolved.
+- Seeded 0.9.1-to-0.9.2 emulator upgrade retained the tested 37 sessions, two pieces, draft, timing/parts/intervals, profile and existing badge date.
+- Actual rendered screens were inspected in light/dark, CZ/EN and representative 360dp/130% font layouts. Keyboard focus in Practice/review/history/recording editors passes without duplicate inset space.
+- Cache/consent/failed-download/quote-offline fixtures pass. Live Wi-Fi, offline cached content, cellular denial without consent and cellular completion after consent were separately checked.
+- Final offline Google provider shows its network error; Back returns with localized cancellation and unchanged local test data. Offline catalogue fallback and online retry pass.
 
-The isolated emulator opens Google's real account-setup UI and cancellation returns safely to the local profile. It does not have a signed-in Google account, so it cannot independently confirm the remaining authenticated behaviors. Runtime tests of Claude, Gemini, Cursor and Copilot integration are not claimed.
+The new avatar regression initially exposed division by zero, then passed after sample-size initialization. Actual small/large Android bitmap decoding is separate from the owner's authenticated picture-import result. Home correctly shows recorded Free Practice when no recent repertoire piece exists.
 
-Publication remains blocked until the remaining mandatory Google behavior and UI/network acceptance checks are satisfied. Codex must not interact with the owner's physical phone. The current work remains tracked in [Issue #7](https://github.com/stokonn/Goldberg/issues/7) and [release issue #17](https://github.com/stokonn/Goldberg/issues/17).
+Screenshots are actual emulator captures with controlled test data. Original design mockups were unavailable; inspection used the written approved specification. The full screen/theme/font/hardware cross-product, audible keyboard playback and physical-device Smart Practice screen-off/battery behavior are not certified. Claude/Gemini/Cursor/Copilot runtime loading was not tested; instruction syntax/references were checked. The permanent Project remains private to authorized accounts; Board layout/Status grouping are verified.
+
+## Artifact
+
+Package com.opus.piano; version 0.9.2; code 9. Archive, supplied icon resources and actual signing compatibility against the trusted published 0.9.1 APK pass. The existing compatible Android Debug certificate is retained, not a new production signing identity.
+
+APK SHA-256: `7470fe7b477678946040df452813fc47708489883543bb3ea57bb2148bab4e7f`.
+
+Signing SHA-256: `53eface4978f03dd7f0d7f1eb97ab94eed97055fe04a2a0fab9a7f280141d59e`.
 
 [Home](Home) · [Developer Guide](Developer-Guide) · [Settings](Settings-and-Customization)
-
-## Resumed UI checks
-
-The Practice notes field was inspected with the keyboard open in English/light and Czech/dark. The focused field and essential practice controls remain visible without duplicated keyboard padding. Review, historical notes and recording-editor focus were also inspected. Home, Profile and Practice remain accessible at 360dp width and 130% font scale; secondary content may scroll where necessary. Original design mockups are unavailable, so visual comparison uses the written specification. Audible harpsichord playback and the complete combination of every screen/theme/font size are not claimed tested.
-
-The permanent Project now uses a Board layout grouped by Status. The Project remains private and requires an authorized GitHub account; public repository Issues and this Wiki remain separate. Application tasks are not closed merely because implementation exists locally.
-
-## Final resumed automated run
-
-The avatar regression first failed with a genuine division-by-zero in bitmap sampling. Initializing the sample size fixed it; all 31 Android tests then passed, including small and bounded large PNG decoding. This does not establish successful authenticated Google image retrieval. Home now shows the latest recorded session when Free Practice has produced history without a recent repertoire piece.
-
-Candidate metadata: com.opus.piano, 0.9.2, version code 9. Actual signing matches the trusted published 0.9.1 APK. Candidate SHA-256: `7470fe7b477678946040df452813fc47708489883543bb3ea57bb2148bab4e7f`. This is an unreleased debug candidate, not a release download. Application source remains uncommitted while mandatory Google behaviors remain unverified.
