@@ -1,6 +1,6 @@
 # Verification — Goldberg 0.9.2
 
-The six previously outstanding Google scenarios now pass owner-reported manual verification. Application acceptance is complete; remote CI and release publication are tracked separately in [Issue #17](https://github.com/stokonn/Goldberg/issues/17). This page does not claim that a release has already been published.
+Application acceptance review passes. The normal [Goldberg 0.9.2 release](https://github.com/stokonn/Goldberg/releases/tag/v0.9.2) uses the verified compatible APK. A build alone was not used as release acceptance.
 
 ## Owner-reported manual Google results
 

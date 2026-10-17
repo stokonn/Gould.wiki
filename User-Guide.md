@@ -2,7 +2,7 @@
 
 ## Home
 
-Published 0.9.1 shows configurable metrics and recent pieces. The developing 0.9.2 redesign shows today's practice, current streak, seven local calendar days, a daily sourced music quotation and recent pieces. It removes practice-start actions from Home. Zero activity is not drawn as a practice bar. Sessions use their recorded local practice day, consistently with historical statistics.
+Goldberg 0.9.2 shows today's practice, current streak, seven local calendar days, a daily sourced music quotation and recent pieces. It removes practice-start actions from Home. Zero activity is not drawn as a practice bar. Sessions use their recorded local practice day, consistently with historical statistics.
 
 ## Repertoire and catalogue
 
@@ -16,7 +16,7 @@ Recovery never automatically restarts the microphone. If a draft cannot be read,
 
 ## Profile, statistics and badges
 
-Local nickname and avatar editing remain independent of any account. Developing 0.9.2 adds manually entered favorite artist, piece, era and biography, four compact statistics and up to five showcased earned badges. Tap the profile identity to edit it. The badge icon opens the collection; manage displayed badges there. Unlock dates and progress remain part of the journal. History has its own destination.
+Local nickname and avatar editing remain independent of any account. Goldberg 0.9.2 adds manually entered favorite artist, piece, era and biography, four compact statistics and up to five showcased earned badges. Tap the profile identity to edit it. The badge icon opens the collection; manage displayed badges there. Unlock dates and progress remain part of the journal. History has its own destination.
 
 ## Composer information
 

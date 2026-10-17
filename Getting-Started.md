@@ -8,6 +8,6 @@ Choose Czech, English or the system language and your preferred appearance. Add 
 
 Smart Practice is optional and experimental. Microphone permission is requested when listening is enabled. Denying it leaves manual practice available. The app does not upload recordings for detection. Interrupted drafts should be recovered before starting a different session.
 
-Google identity is optional. The 0.9.2 development source integrates Credential Manager with the supplied Web client ID; the owner reports successful real Google authentication on a Samsung Galaxy A55. That was the owner’s manual test, not Codex testing. Avatar import, nickname preservation, authenticated restart, account switching and sign-out remain unverified. Local nickname/avatar editing works without an account. Signing in does not provide cloud backup or synchronization.
+Google identity is optional. The 0.9.2 source integrates Credential Manager with the supplied Web client ID; the owner reports successful real Google authentication on a Samsung Galaxy A55. That was the owner’s manual test, not Codex testing. The owner individually confirmed all six Google identity scenarios: PASS — owner-reported manual verification. See [Verification](Verification) for exact observations and evidence boundaries. Local nickname/avatar editing works without an account. Signing in does not provide cloud backup or synchronization.
 
 [Home](Home) · [User Guide](User-Guide)
