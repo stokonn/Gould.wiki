@@ -1,3 +1,16 @@
+# Changelog & Roadmap — Goldberg 0.11
+
+0.11 Stable integrates the approved Music Database Update: shared Discover/Library catalogue, sourced details, optional provider search, offline bundles/cache and verified Android work. Personal data and backup compatibility are preserved.
+
+The existing public catalogue API is read-only and currently empty. Backend OAuth, community writes and practice sync remain disabled. No future-version scope or live integration is implied. Historical v0.11-rc.1 is preserved unchanged; no additional RC was created.
+
+[0.11 release](https://github.com/stokonn/Goldberg/releases/tag/v0.11) · [Exact validation and limits](https://github.com/stokonn/Goldberg/blob/main/docs/releases/GOLDBERG-0.11.md).
+
+created by stokonn with love <3
+
+<details>
+<summary>Preserved earlier documentation and dated development history</summary>
+
 ## Goldberg 0.11-rc.1 — published release candidate (October 25, 2026)
 
 [Download Goldberg 0.11-rc.1](https://github.com/stokonn/Goldberg/releases/tag/v0.11-rc.1).
@@ -73,3 +86,5 @@ Stage 7B Android client verification is **READY FOR OWNER REVIEW**, not accepted
 Proposed owner disposition: ACCEPT WITH DOCUMENTED LIMITATIONS for the verified client scope. Three Admin Settings label/control pairs duplicate TalkBack focus stops; audible speech quality, subjective motion comfort and exhaustive configurations remain unverified. Live G1–G9/G11 integration is BLOCKED until Stage 6 authorization; Stage 8 integration/release gates remain separate. No main merge, production activation or release has occurred. See the branch's Stage 7B FINAL-OWNER-REPORT.md and existing Issue #31 for evidence and the pending owner decision.
 
 created by stokonn with love <3
+
+</details>

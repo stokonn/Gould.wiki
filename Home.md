@@ -1,3 +1,22 @@
+# Goldberg 0.11
+
+Goldberg is a native Android practice journal with a shared music catalogue in Discover and Library, sourced encyclopedia details, offline bundles and Smart Cache. Your repertoire, practice history, drafts and backups stay local.
+
+[Download Goldberg 0.11 Stable](https://github.com/stokonn/Goldberg/releases/tag/v0.11) · [Release notes and verified limits](https://github.com/stokonn/Goldberg/blob/main/docs/releases/GOLDBERG-0.11.md).
+
+Use [Getting Started](Getting-Started), [User Guide](User-Guide), [Settings & Customization](Settings-and-Customization), [Developer Guide](Developer-Guide), [FAQ & Troubleshooting](FAQ-and-Troubleshooting), [Changelog & Roadmap](Changelog-and-Roadmap) and [Credits & Licenses](Credits-and-Licenses).
+
+The public catalogue API allows reads and currently has no published records. Backend OAuth, community writes and practice uploads remain disabled. Optional provider search is separate and requires the app's online-search consent.
+
+![Goldberg 0.11 catalogue detail](images/goldberg-0.11-catalogue-detail.png)
+
+Verified API36 emulator render from a7bb2aa; recorded provider fixture, not physical-device or live-provider evidence.
+
+created by stokonn with love <3
+
+<details>
+<summary>Preserved earlier documentation and dated development history</summary>
+
 ## Goldberg 0.11-rc.1 — published release candidate (October 25, 2026)
 
 [Download Goldberg 0.11-rc.1](https://github.com/stokonn/Goldberg/releases/tag/v0.11-rc.1).
@@ -69,3 +88,5 @@ The Bach's Secret keyboard and Tux terminal captures below are retained from the
 ![Offline terminal easter egg](images/tux-development.png)
 
 [Verification status](Verification) separates automated/emulator checks from the owner’s manual report. The six 0.10 Google scenarios are recorded as PASS — owner-reported manual verification.
+
+</details>
