@@ -1,16 +1,18 @@
-# Goldberg 0.11
+# Gould — Piano Practice Journal
 
-Goldberg is a native Android practice journal with a shared music catalogue in Discover and Library, sourced encyclopedia details, offline bundles and Smart Cache. Your repertoire, practice history, drafts and backups stay local.
+> **Latest release:** [Gould 0.13 — Project Renaissance (pre-release)](https://github.com/stokonn/Gould/releases/tag/v0.13). This is the current published pre-release.
 
-[Download Goldberg 0.11 Stable](https://github.com/stokonn/Goldberg/releases/tag/v0.11) · [Release notes and verified limits](https://github.com/stokonn/Goldberg/blob/main/docs/releases/GOLDBERG-0.11.md).
+Gould is a local-first Android music practice journal for repertoire, sessions, notes, recordings and achievements. Library and Discover share sourced music catalogue data; Studio supports manual or experimental Smart Practice and explicit local audio recording.
 
-Use [Getting Started](Getting-Started), [User Guide](User-Guide), [Settings & Customization](Settings-and-Customization), [Developer Guide](Developer-Guide), [FAQ & Troubleshooting](FAQ-and-Troubleshooting), [Changelog & Roadmap](Changelog-and-Roadmap) and [Credits & Licenses](Credits-and-Licenses).
+**Download:** [Gould 0.13 Pre-release](https://github.com/stokonn/Gould/releases/tag/v0.13) · [All releases](https://github.com/stokonn/Gould/releases).
 
-The public catalogue API allows reads and currently has no published records. Backend OAuth, community writes and practice uploads remain disabled. Optional provider search is separate and requires the app's online-search consent.
+**0.13 changes:** approximately 6.3 MB APK, faster recording metadata/database queries, more consistent Studio recording-list refresh and recovery. [Release notes](https://github.com/stokonn/Gould/blob/main/docs/releases/GOULD-0.13.md).
 
-![Goldberg 0.11 catalogue detail](images/goldberg-0.11-catalogue-detail.png)
+[Getting Started](Getting-Started) · [User Guide](User-Guide) · [Settings & Customization](Settings-and-Customization) · [Developer Guide](Developer-Guide) · [FAQ & Troubleshooting](FAQ-and-Troubleshooting) · [Changelog & Roadmap](Changelog-and-Roadmap) · [Credits & Licenses](Credits-and-Licenses)
 
-Verified API36 emulator render from a7bb2aa; recorded provider fixture, not physical-device or live-provider evidence.
+Practice data and recordings remain local unless deliberately exported. The optional public catalogue API is read-only and currently has no approved published records. Backend OAuth, community submissions and practice uploads remain disabled.
+
+Historical Goldberg screenshots and release evidence are preserved in Git history, not misrepresented as new Gould 0.13 captures.
 
 created by stokonn with love <3
 
@@ -19,7 +21,7 @@ created by stokonn with love <3
 
 ## Goldberg 0.11-rc.1 — published release candidate (October 25, 2026)
 
-[Download Goldberg 0.11-rc.1](https://github.com/stokonn/Goldberg/releases/tag/v0.11-rc.1).
+[Download Goldberg 0.11-rc.1](https://github.com/stokonn/Gould/releases/tag/v0.11-rc.1).
 The candidate is a signed, non-debuggable release build, versionCode 12. Goldberg
 0.10.1 remains the latest stable release. Catalogue, encyclopedia, offline bundles,
 Smart Cache and accepted Android UI work are included; the Stage 8 Settings focus,
@@ -30,7 +32,7 @@ collection remain disabled. No private Cloudflare Worker has been deployed.**
 The existing private Supabase schema is deployed, but it is not a live public
 community service. Personal practice data remains local.
 
-[Candidate CI](https://github.com/stokonn/Goldberg/actions/runs/40212684482):302 JVM
+[Candidate CI](https://github.com/stokonn/Gould/actions/runs/40212684482):302 JVM
 cases passed;203 native cases,192 passed/11 existing fixture or probe-dependent
 skips/0 failures on API36. Seeded 0.10.1 upgrade preserved original rows, preferences
 and37 sessions;offline startup and process-death integrity checks passed. CI uses
@@ -47,7 +49,7 @@ status where they describe pending UI corrections or the absence of a candidate.
 
 Goldberg is a native Android music journal for classical pianists, created by stokonn. It combines a personal repertoire, manual and experimental Smart Practice timing, multi-piece session review, statistics and earned badges.
 
-The current release is [Goldberg 0.10.1](https://github.com/stokonn/Goldberg/releases/tag/v0.10.1). It refines the editorial interface, local composer favorites, Favorite Artist selection and historical session editing while preserving the existing practice journal. Google identity is optional profile identity, not cloud practice synchronization.
+The current release is [Goldberg 0.10.1](https://github.com/stokonn/Gould/releases/tag/v0.10.1). It refines the editorial interface, local composer favorites, Favorite Artist selection and historical session editing while preserving the existing practice journal. Google identity is optional profile identity, not cloud practice synchronization.
 
 Start with [Getting Started](Getting-Started), then read the [User Guide](User-Guide). See [Settings & Customization](Settings-and-Customization), [FAQ & Troubleshooting](FAQ-and-Troubleshooting), [Developer Guide](Developer-Guide), [Changelog & Roadmap](Changelog-and-Roadmap) and [Credits & Licenses](Credits-and-Licenses).
 
