@@ -1,100 +1,40 @@
 # Gould — Piano Practice Journal
 
-> **Latest release:** [Gould 0.14.0 (pre-release)](https://github.com/stokonn/Gould/releases/tag/v0.14.0). It is not Stable.
+> **Latest release:** [Gould 0.18.0 (pre-release)](https://github.com/stokonn/Gould/releases/tag/v0.18.0). It is not Stable.
 
-> Gould 0.14.0 is now published as a pre-release; its signed APK requires Android 11 (API 30) or later.
+Gould is a local-first Android music practice journal for repertoire, sessions, notes, recordings and achievements. Library includes a curated, sourced music catalogue. Studio supports manual or experimental Smart Practice and explicit local audio recording.
 
-Gould is a local-first Android music practice journal for repertoire, sessions, notes, recordings and achievements. Library includes sourced music catalogue data; Studio supports manual or experimental Smart Practice and explicit local audio recording. Discover remains preserved but is temporarily hidden in 0.14.0.
+**Download:** [Gould 0.18.0 Pre-release](https://github.com/stokonn/Gould/releases/download/v0.18.0/Gould-0.18.0-release.apk) · [All releases](https://github.com/stokonn/Gould/releases)
 
-**Download:** [Gould 0.14.0 Pre-release](https://github.com/stokonn/Gould/releases/tag/v0.14.0) · [All releases](https://github.com/stokonn/Gould/releases).
+## What is in Gould
 
-**0.13 changes:** approximately 6.3 MB APK, faster recording metadata/database queries, more consistent Studio recording-list refresh and recovery. [Release notes](https://github.com/stokonn/Gould/blob/main/docs/releases/GOULD-0.13.md).
+- **Repertoire & history** — organise works and pieces, add an entire Work from the catalogue, and revisit sessions, movement progress and practice history. The shared composer catalogue includes curated Bach and Chopin profiles.
+- **Practice Studio** — track manual sessions, use experimental Smart Practice, add notes, switch pieces, queue movements and use the metronome.
+- **Local recordings** — record deliberately from Record → Stop, then replay, export or recover saved takes.
+- **Progress & achievements** — follow weekly activity, statistics, streaks, weekly rewards and earned badges.
+- **Home-screen widgets** — Quick Practice and Weekly Activity bring your journal to the launcher without automatically starting the microphone or timer.
+- **Backups & control** — export and restore portable journal backups, with a separate option for audio files.
 
-[Getting Started](Getting-Started) · [User Guide](User-Guide) · [Settings & Customization](Settings-and-Customization) · [Developer Guide](Developer-Guide) · [FAQ & Troubleshooting](FAQ-and-Troubleshooting) · [Changelog & Roadmap](Changelog-and-Roadmap) · [Credits & Licenses](Credits-and-Licenses)
+The current source (versionName `0.19.0-dev`) additionally contains the card-style
+appearance redesign and expanded layout/visibility customization. It is not part of
+the published 0.18.0 APK.
 
-Gould 0.14.0 adds Activity and weekly progression. Each eligible perfect week can grant one cosmetic; Beta Week can earn its cosmetic but does not advance official Streak or Freeze progress. Four consecutive perfect official Streak weeks grant an additional Freeze. Optional online catalogue-provider searches require explicit consent. Backend OAuth, community writes and practice uploads remain disabled.
+<p align="center">
+  <img src="images/gould-0.18/home-en-ivory.jpg" width="200" alt="Gould 0.18 Home">
+  <img src="images/gould-0.18/activity-en-ivory.jpg" width="200" alt="Gould 0.18 Activity">
+  <img src="images/gould-0.18/library-en-ivory.jpg" width="200" alt="Gould 0.18 Library">
+  <img src="images/gould-0.18/studio-en-ivory.jpg" width="200" alt="Gould 0.18 Studio">
+  <img src="images/gould-0.18/profile-en-ivory.jpg" width="200" alt="Gould 0.18 Profile">
+</p>
 
-See the [Gould 0.13 guide screenshots](images/gould-0.13/CAPTURE-EVIDENCE.md) for verified emulator captures. They are not physical-device evidence.
+<p align="center"><em>Home, Activity, Library, Studio and Profile in English (Ivory). Czech and Nocturne captures are in the <a href="User-Guide">User Guide</a>.</em></p>
 
-Practice data and recordings remain local unless deliberately exported. The optional public catalogue API is read-only and currently has no approved published records. Backend OAuth, community submissions and practice uploads remain disabled.
+Gould 0.18.0 is versionCode 18 for `com.opus.piano`, keeps the same local database, backups and signing identity, and adds public-domain composition artwork assets with hash-pinned provenance. See the [User Guide](User-Guide) for behaviour, [Changelog & Roadmap](Changelog-and-Roadmap) for the change list and [capture evidence](images/gould-0.18/CAPTURE-EVIDENCE.md) for screenshot provenance. The screenshots are inspected emulator captures with synthetic data; they are not physical-device evidence.
 
-Historical Goldberg screenshots and release evidence are preserved in Git history, not misrepresented as new Gould 0.13 captures.
+## Data and privacy
 
-created by stokonn with love <3
+Practice data and recordings remain local unless deliberately exported. The composer catalogue is bundled locally; optional online catalogue search talks to third-party providers such as MusicBrainz directly from your device and requires explicit consent. Gould operates no product community backend, BFF or cloud catalogue API. Google sign-in uses Android Credential Manager and stays on the device; there are no community submissions or practice uploads.
 
-<details>
-<summary>Preserved earlier documentation and dated development history</summary>
-
-## Goldberg 0.11-rc.1 — published release candidate (October 25, 2026)
-
-[Download Goldberg 0.11-rc.1](https://github.com/stokonn/Gould/releases/tag/v0.11-rc.1).
-The candidate is a signed, non-debuggable release build, versionCode 12. Goldberg
-0.10.1 remains the latest stable release. Catalogue, encyclopedia, offline bundles,
-Smart Cache and accepted Android UI work are included; the Stage 8 Settings focus,
-full navigation labels and test-scaffold contrast corrections are included.
-
-**Production community networking, cloud sign-in and real-user contribution
-collection remain disabled. No private Cloudflare Worker has been deployed.**
-The existing private Supabase schema is deployed, but it is not a live public
-community service. Personal practice data remains local.
-
-[Candidate CI](https://github.com/stokonn/Gould/actions/runs/40212684482):302 JVM
-cases passed;203 native cases,192 passed/11 existing fixture or probe-dependent
-skips/0 failures on API36. Seeded 0.10.1 upgrade preserved original rows, preferences
-and37 sessions;offline startup and process-death integrity checks passed. CI uses
-debug rebuilds;the release APK certificate was independently verified against the
-published APK. Final0.11/cloud acceptance remains open for credentials/privateTLS/
-OAuth,privacy/source policy,operational backup custody and public API/client adoption.
-
-Earlier dated entries below are historical and are superseded by this candidate
-status where they describe pending UI corrections or the absence of a candidate.
-
----
-
-# Goldberg
-
-Goldberg is a native Android music journal for classical pianists, created by stokonn. It combines a personal repertoire, manual and experimental Smart Practice timing, multi-piece session review, statistics and earned badges.
-
-The current release is [Goldberg 0.10.1](https://github.com/stokonn/Gould/releases/tag/v0.10.1). It refines the editorial interface, local composer favorites, Favorite Artist selection and historical session editing while preserving the existing practice journal. Google identity is optional profile identity, not cloud practice synchronization.
-
-Start with [Getting Started](Getting-Started), then read the [User Guide](User-Guide). See [Settings & Customization](Settings-and-Customization), [FAQ & Troubleshooting](FAQ-and-Troubleshooting), [Developer Guide](Developer-Guide), [Changelog & Roadmap](Changelog-and-Roadmap) and [Credits & Licenses](Credits-and-Licenses).
-
-Screenshots are added only after actual emulator capture and inspection. No illustrative mockup is presented as a verified app screenshot. Codex performs no physical-phone testing; owner-reported results are attributed separately below.
+[Getting Started](Getting-Started) · [User Guide](User-Guide) · [Settings & Customization](Settings-and-Customization) · [Developer Guide](Developer-Guide) · [FAQ & Troubleshooting](FAQ-and-Troubleshooting) · [Changelog & Roadmap](Changelog-and-Roadmap) · [Credits & Licenses](Credits-and-Licenses) · [Verification](Verification)
 
 created by stokonn with love <3
-
-## Goldberg 0.10.1 emulator captures
-
-These inspected captures use a generic local identity. No private reference images or new third-party portrait files are published here.
-
-![Goldberg 0.10.1 Profile](images/goldberg-0.10.1-profile.png)
-
-![Goldberg 0.10.1 About](images/goldberg-0.10.1-about.png)
-
-![Goldberg 0.10.1 Appearance](images/goldberg-0.10.1-appearance.png)
-
-![Goldberg 0.10.1 Tux](images/goldberg-0.10.1-tux.png)
-
-## Historical development screenshots
-
-These are actual emulator captures of the 0.10 verification build, using controlled test data. They are not physical-device verification. The Google scenarios reported below were manually tested by the owner.
-
-![Goldberg 0.10 Home](images/goldberg-0.10-home.png)
-
-![Goldberg 0.10 Repertoire](images/goldberg-0.10-repertoire.png)
-
-![Goldberg 0.10 Practice](images/goldberg-0.10-practice.png)
-
-![Goldberg 0.10 Profile](images/goldberg-0.10-profile.png)
-
-![Goldberg 0.10 Settings](images/goldberg-0.10-settings.png)
-
-The Bach's Secret keyboard and Tux terminal captures below are retained from the verified 0.9.2 emulator build; those screens were not recaptured for 0.10.
-
-![Bach’s Secret](images/bach-keyboard-development.png)
-
-![Offline terminal easter egg](images/tux-development.png)
-
-[Verification status](Verification) separates automated/emulator checks from the owner’s manual report. The six 0.10 Google scenarios are recorded as PASS — owner-reported manual verification.
-
-</details>
